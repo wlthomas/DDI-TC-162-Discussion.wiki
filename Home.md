@@ -11,3 +11,14 @@ As we move from hand-crafted to automated production of XML schema we have the o
 Clear rules for the generation of XML schema from the COGS storage and UML are the minimum. Tools that can handle multiple encoding of the model (e.g. XML and RDF) should not have to have special cases rules built in (like the "foo" property is always an attribute).
 
 A secondary consideration is whether parsing is simpler if just elements (a parser doesn't have to deal with both elements and attributes.)
+
+SPECIFIC ISSUES (see Issues tag to view, comment, and add issues):
+Should attributes and elements be used or just elements?
+* If both are used what is the appropriate balance between their use?
+* Is verbosity a valid reason for the attributes?
+* If attributes are used how should they be limited?
+  * use of xml:lang attribute
+* Backwards compatibility issues:
+  * CodeValue/ExternalContolledVocabularyEntry
+  * International String or Structured International String
+  * Attributes associated with identification
