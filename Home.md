@@ -12,7 +12,9 @@ Clear rules for the generation of XML schema from the COGS storage and UML are t
 
 A secondary consideration is whether parsing is simpler if just elements (a parser doesn't have to deal with both elements and attributes.)
 
-SPECIFIC ISSUES (see Issues tag to view, comment, and add issues):
+**To create or comment on issues go to the [Issues page](https://github.com/wlthomas/DDI-TC-162-Discussion/issues) for this repository**
+
+SPECIFIC ISSUES:
 Should attributes and elements be used or just elements?
 * If both are used what is the appropriate balance between their use?
 * Is verbosity a valid reason for the attributes?
